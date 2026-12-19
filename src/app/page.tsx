@@ -1,8 +1,9 @@
-import { type LucideIcon, Rocket, ShieldCheck, Zap } from 'lucide-react';
-import Link from 'next/link';
+import { type LucideIcon, Rocket, ShieldCheck, Zap } from 'lucide-react'
+import Link from 'next/link'
 
-import { buttonVariants } from '@/components/ui/button';
-import { cn } from '@/lib/utils';
+import { buttonVariants } from '@/components/ui/button'
+import DiscordLoginButton from '@/components/ui/discord-login-button'
+import { cn } from '@/lib/utils'
 
 const features: { icon: LucideIcon; title: string; body: string }[] = [
   {
@@ -20,13 +21,13 @@ const features: { icon: LucideIcon; title: string; body: string }[] = [
     title: 'Deploy in one command',
     body: 'Push to a live URL with preview builds and rollbacks, no dashboard hopping required.',
   },
-];
+]
 
 const navLinks = [
   { href: '/', label: 'Features' },
   { href: '/', label: 'Pricing' },
   { href: '/', label: 'Docs' },
-] as const;
+] as const
 
 export default function Home() {
   return (
@@ -46,9 +47,7 @@ export default function Home() {
               {link.label}
             </Link>
           ))}
-          <Link href="/" className={cn(buttonVariants(), 'h-10 px-5 sm:h-9')}>
-            Get started
-          </Link>
+          <DiscordLoginButton />
         </nav>
       </header>
 
@@ -60,11 +59,11 @@ export default function Home() {
               Now in public beta
             </p>
             <h1 className="italic text-4xl leading-[1.1] font-bold tracking-tighter text-balance sm:text-5xl sm:leading-[1.05] lg:text-7xl">
-              Ship your project, not your setup
+              YAE Ecosystem
             </h1>
             <p className="max-w-md text-base text-pretty text-foreground/70 sm:text-lg">
-              Orbit scaffolds, wires up and deploys your next idea in one
-              command, so you spend the weekend building the fun parts.
+              Everything and anything for Yae-sama — an open-source stack
+              uniting Bot, Backend, Frontend, and AI.
             </p>
             {/* Buttons stack full-width on mobile for easy thumb taps */}
             <div className="flex w-full flex-col gap-3 pt-2 sm:w-auto sm:flex-row">
@@ -196,5 +195,5 @@ export default function Home() {
         </nav>
       </footer>
     </div>
-  );
+  )
 }
