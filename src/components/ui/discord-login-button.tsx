@@ -7,10 +7,9 @@ import { Button } from './button'
 
 export default function DiscordLoginButton() {
   const handleLogin = async () => {
-    authClient.signIn.social({
+    await authClient.signIn.social({
       provider: 'discord',
       callbackURL: `${window.location.origin}/`,
-      errorCallbackURL: `${window.location.origin}/?error=auth`,
     })
   }
 
