@@ -5,6 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --font-sans: var(--font-roboto), system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
@@ -126,5 +127,13 @@
   }
   html {
     @apply font-sans;
+  }
+
+  html {
+    scrollbar-width: none; /* Firefox, Chrome 121+ */
+    -ms-overflow-style: none; /* Edge เก่า */
+  }
+  html::-webkit-scrollbar {
+    display: none; /* Safari และ Chrome รุ่นเก่า */
   }
 }
