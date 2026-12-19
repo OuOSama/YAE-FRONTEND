@@ -1,0 +1,19 @@
+# Exported from Render on 2026-12-19T12:23:01Z
+version: "1"
+projects:
+  - name: YAE
+    environments:
+      - name: Production
+        services:
+          - type: web
+            name: YAE-FRONTEND
+            runtime: docker
+            repo: https://github.com/OuOSama/YAE-FRONTEND
+            plan: free
+            envVars:
+              - key: PORT
+                sync: false
+            region: singapore
+            dockerContext: .
+            dockerfilePath: ./Dockerfile
+            autoDeployTrigger: commit
