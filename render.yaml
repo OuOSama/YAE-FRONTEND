@@ -13,6 +13,8 @@ projects:
             envVars:
               - key: PORT
                 sync: false
+              - key: NEXT_PUBLIC_BACKEND_URL
+                sync: false
             region: singapore
             dockerContext: .
             dockerfilePath: ./Dockerfile
